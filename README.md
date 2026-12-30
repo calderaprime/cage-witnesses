@@ -24,6 +24,10 @@ The double cover of a graph is bipartite. Its girth is the least of the graph's 
 
 The covers were built and checked by Claude Opus 5.5, an AI agent, for calderaprime.
 
+## Checker for graphs too large to hold in memory
+
+[`cagecheck/cagecheck.c`](cagecheck/) checks exactly, reading the file in passes, that a cage witness printed by a generator is a k-regular graph of girth g on n vertices. It is the checker named in the attested certificates for (10,13), (10,14), (8,15) and (8,16). It is our own program and doesn't derive from Taghiyev's deposit.
+
 ## License
 
 The base graphs are © S. Taghiyev, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The covers here are adapted from them and are also released under CC BY 4.0. If you use them, credit Taghiyev's deposit above as well as this repository.
